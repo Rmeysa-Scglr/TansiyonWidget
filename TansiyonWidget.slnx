@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../TansiyonWidget.MsTest/TansiyonWidget.MsTest.csproj" Id="575775d3-6d00-4969-bd54-0fcb24c4e44e" />
+  <Project Path="../TansiyonWidget.Test/TansiyonWidget.Test.csproj" Id="fadccf39-ccfb-4fd6-9677-6ad3635ba759" />
+  <Project Path="TansiyonWidget.csproj" Id="548f6f90-d8c9-4061-9d47-62aa2ad66c78" />
+</Solution>
